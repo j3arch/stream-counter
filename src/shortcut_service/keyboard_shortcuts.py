@@ -24,3 +24,4 @@ def keyboard_shortcuts_listener(timer: Timer, loop: asyncio.AbstractEventLoop) -
     listener = keyboard.Listener(on_press=on_press)
     listener.start()
     print("shortcuts active")
+    return listener
