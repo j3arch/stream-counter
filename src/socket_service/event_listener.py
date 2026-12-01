@@ -66,9 +66,7 @@ def setup_socket(timer: Timer) -> None:
                 added = (bits // 100) * config.SECONDS_PER_100_BITS
                 timer.add_seconds(added)
                 timer.add_bits_to_milestone(bits)
-                print(f"Processed {bits} bits. Added {added}s")
-                
-                
+                print(f"Processed {bits} bits. Added {added}s")             
 
 async def streamlabs_event_listener(timer: Timer) -> None: 
     setup_socket(timer)  #connects to the websocket and waits for the events
@@ -77,3 +75,7 @@ async def streamlabs_event_listener(timer: Timer) -> None:
 
     await sio.connect(url)
     await sio.wait()
+
+async def disconnect_socket() -> None:
+    if sio.connected:
+        await sio.disconnect()
