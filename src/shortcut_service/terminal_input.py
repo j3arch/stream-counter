@@ -3,7 +3,7 @@ from timer_service import Timer
 
 async def terminal_controller(timer: Timer, stop_event: asyncio.Event) -> None:
     print("Terminal controls active.")
-    print("Use: start/pause/claim/exit, or a number like 60 / -30")
+    print("Use: start/pause/claim/reset/exit, or a number like 60 / -30")
 
     while True:
         raw = await asyncio.to_thread(input, "> ")
@@ -38,7 +38,7 @@ async def terminal_controller(timer: Timer, stop_event: asyncio.Event) -> None:
         try:
             amount = int(raw)
         except ValueError:
-            print("Invalid input. Use start, pause, resume, reset, exit or a whole number.")
+            print("Invalid input. Use start, pause, claim, reset, exit or a whole number.")
             continue
 
         timer.add_seconds(amount)
