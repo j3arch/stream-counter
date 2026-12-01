@@ -1,9 +1,7 @@
 import asyncio
 from timer_service import Timer
-import os
-import signal
 
-async def terminal_controller(timer: Timer) -> None:
+async def terminal_controller(timer: Timer, stop_event: asyncio.Event) -> None:
     print("Terminal controls active.")
     print("Use: start/pause/claim/exit, or a number like 60 / -30")
 
@@ -32,8 +30,8 @@ async def terminal_controller(timer: Timer) -> None:
             continue
 
         if cmd == "exit":
-            print("Stream ended")
-            os.kill(os.getpid(), signal.SIGINT)
+            stop_event.set()
+            return
 
 
 
