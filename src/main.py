@@ -24,10 +24,11 @@ async def main() -> None:
         await stop_event.wait()
     finally:
         listener.stop()
+        await disconnect_socket()
         for task in tasks:
             task.cancel()
         await asyncio.gather(*tasks, return_exceptions=True)
-        await disconnect_socket()
+        
 
 if __name__ == "__main__":
     try:
