@@ -5,7 +5,7 @@ import signal
 
 async def terminal_controller(timer: Timer) -> None:
     print("Terminal controls active.")
-    print("Use: start/pause/resume/claim/exit, or a number like 60 / -30")
+    print("Use: start/pause/claim/exit, or a number like 60 / -30")
 
     while True:
         raw = await asyncio.to_thread(input, "> ")
@@ -19,11 +19,6 @@ async def terminal_controller(timer: Timer) -> None:
         if cmd == "pause":
             timer.pause()
             print("Timer paused")
-            continue
-
-        if cmd == "resume":
-            timer.resume()
-            print("Timer resumed")
             continue
 
         if cmd == "claim":
