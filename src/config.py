@@ -21,14 +21,14 @@ SECONDS_PER_1_USD = int(userdata.get("SECONDS_PER_1_USD", "30"))
 
 # Bonus time for sub bundles
 
-BONUS_SECONDS_PER_5_SUBS = int(userdata.get("SECONDS_PER_5_SUBS", 120))
-BONUS_SECONDS_PER_10_SUBS = int(userdata.get("SECONDS_PER_10_SUBS", 300))
-BONUS_SECONDS_PER_20_SUBS = int(userdata.get("SECONDS_PER_20_SUBS", 600))
+BONUS_SECONDS_PER_5_SUBS = int(userdata.get("BONUS_SECONDS_PER_5_SUBS", 120))
+BONUS_SECONDS_PER_10_SUBS = int(userdata.get("BONUS_SECONDS_PER_10_SUBS", 300))
+BONUS_SECONDS_PER_20_SUBS = int(userdata.get("BONUS_SECONDS_PER_20_SUBS", 600))
 
 # Bonus time for donations
 
-BONUS_SECONDS_PER_25_USD = int(userdata.get("SECONDS_PER_25_USD", 150))
-BONUS_SECONDS_PER_100_USD = int(userdata.get("SECONDS_PER_100_USD", 600))
+BONUS_SECONDS_PER_25_USD = int(userdata.get("BONUS_SECONDS_PER_25_USD", 150))
+BONUS_SECONDS_PER_100_USD = int(userdata.get("BONUS_SECONDS_PER_100_USD", 600))
 
 # Timer cap
 
