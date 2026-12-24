@@ -1,9 +1,10 @@
 # Python-generated files
 __pycache__/
 __pycache__
+*.pyc
 
 # Virtual environments
-.venv
+.venv/
 .env
 
 # User files
