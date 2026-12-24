@@ -6,7 +6,7 @@ STATE_FILE = BASE_DIR / "timer_state.json"
 TIMER_FILE = BASE_DIR / "timer.txt"
 MILESTONE_FILE = BASE_DIR / "milestones.txt"
 
-USERDATA_PATH = Path(__file__).parent.parent / "userdata.json"
+USERDATA_PATH = BASE_DIR / "userdata.json"
 
 with USERDATA_PATH.open("r", encoding="utf-8") as file:
     userdata = json.load(file)
