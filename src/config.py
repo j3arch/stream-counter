@@ -1,11 +1,17 @@
 import json
 from pathlib import Path
+import sys
 
-BASE_DIR = Path(__file__).resolve().parent.parent
+if getattr(sys, "frozen", False):
+    BASE_DIR = Path(sys.executable).resolve().parent
+else:
+    BASE_DIR = Path(__file__).resolve().parent.parent
+    
 STATE_FILE = BASE_DIR / "timer_state.json"
 TIMER_FILE = BASE_DIR / "timer.txt"
 MILESTONE_FILE = BASE_DIR / "milestones.txt"
 
+# userdata
 USERDATA_PATH = BASE_DIR / "userdata.json"
 
 with USERDATA_PATH.open("r", encoding="utf-8") as file:
