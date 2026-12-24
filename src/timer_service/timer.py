@@ -3,7 +3,6 @@ import asyncio
 import config
 import json
 import os
-from pathlib import Path
 
 class Timer:
     def __init__(self, initial_seconds: int) -> None:
