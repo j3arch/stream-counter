@@ -9,7 +9,14 @@
 - Set your desired values if needed. (otherwise use default ones)
 
 ## Usage:
-- Run the script, display the values from timer.txt and milestones.txt with your streaming software.
+- Download the lastest release.
+- Run the script.
+- Use the terminal commands:
+    - start - starts the timer.
+    - pause - pauses the timer.
+    - reset - resets the timer and all values to default ones.
+    - claim - claims the milestone (can also be done with Right Shift button)
+    - exit - exits the program, and closes the script (note that the current values remain saved)
 
 ## Contributing:
 
