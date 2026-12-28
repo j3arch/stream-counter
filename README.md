@@ -6,7 +6,7 @@
 
 ## Quick Start:
 - Add your twitch and streamlabs token to userdata.json (example shown in example.userdata.json)
-- Set your desired values if needed. (otherwise use default ones)
+- Set your desired values if needed. (otherwise the program will use the default ones)
 
 ## Usage:
 - Download the lastest release.
@@ -17,6 +17,7 @@
     - reset - resets the timer and all values to default ones.
     - claim - claims the milestone (can also be done with Right Shift button)
     - exit - exits the program, and closes the script (note that the current values remain saved)
+    - numbers like "60" / "-60" - to manually add or remove time if needed.
 
 ## Contributing:
 
