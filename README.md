@@ -1,6 +1,6 @@
 # stream-counter
 ## Description:
-- Stream counter v.1, made with Python
+- Stream counter v.1.0.0
     - Python script that converts donations/subs/bits to the time, and adds it to the countdown timer. When the timer runs out, stream ends.
     - Timer displayed with streaming software (ie OBS, Streamlabs, etc.)
 
@@ -25,6 +25,8 @@
 ```
 Set your desired values if needed. (otherwise the program will use the default ones)
 
+- Display the output of timer.txt and milestones.txt with your desired streaming software.
+
 ## Usage:
 - Download the lastest release.
 - Run the script.
@@ -32,7 +34,7 @@ Set your desired values if needed. (otherwise the program will use the default o
     - start - starts the timer.
     - pause - pauses the timer.
     - reset - resets the timer and all values to default ones.
-    - claim - claims the milestone (can also be done with Right Shift button)
+    - claim - claims the milestone (can also be done with 'Right Shift' button)
     - exit - exits the program, and closes the script (note that the current values remain saved)
     - numbers like "60" / "-60" - to manually add or remove time if needed.
 
