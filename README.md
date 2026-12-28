@@ -5,8 +5,25 @@
     - Timer displayed with streaming software (ie OBS, Streamlabs, etc.)
 
 ## Quick Start:
-- Add your twitch and streamlabs token to userdata.json (example shown in example.userdata.json)
-- Set your desired values if needed. (otherwise the program will use the default ones)
+- Create a userdata.json file in your home directory (or use example.userdata.json, remove the "example." part) with the following structure:
+```json
+{
+    "TWITCH_TOKEN": "Your twitch token",
+    "STREAMLABS_SOCKET_TOKEN": "Your streamlabs token",
+    "TWITCH_NAME": "your twitch name",
+    "TWITCH_CHANNEL": "your twitch channel",
+    "SECONDS_PER_SUB": 60,
+    "SECONDS_PER_100_BITS": 30,
+    "SECONDS_PER_1_USD": 30,
+    "BONUS_SECONDS_PER_5_SUBS": 120,
+    "BONUS_SECONDS_PER_10_SUBS": 300,
+    "BONUS_SECONDS_PER_20_SUBS": 600,
+    "BONUS_SECONDS_PER_25_USD": 150,
+    "BONUS_SECONDS_PER_100_USD": 600,
+    "TIMER_CAP_SECONDS": 43200
+}
+```
+Set your desired values if needed. (otherwise the program will use the default ones)
 
 ## Usage:
 - Download the lastest release.
