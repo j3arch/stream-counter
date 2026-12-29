@@ -23,6 +23,9 @@
     "TIMER_CAP_SECONDS": 43200
 }
 ```
+> [!Danger] 
+> Do not share your twitch/streamlabs tokens, or other sensitive data.
+
 Set your desired values if needed. (otherwise the program will use the default ones)
 
 - Display the output of timer.txt and milestones.txt with your desired streaming software.
