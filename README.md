@@ -23,7 +23,7 @@
     "TIMER_CAP_SECONDS": 43200
 }
 ```
-> [!Danger] 
+> [!CAUTION] 
 > Do not share your twitch/streamlabs tokens, or other sensitive data.
 
 Set your desired values if needed. (otherwise the program will use the default ones)
