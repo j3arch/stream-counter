@@ -5,7 +5,7 @@
     - Timer displayed with streaming software (ie OBS, Streamlabs, etc.)
 
 ## Quick Start:
-- Create a 'userdata.json' file in your home directory (or use example.userdata.json, remove the "example." part) with the following structure:
+1. Create a 'userdata.json' file in your home directory (or use example.userdata.json, remove the "example." part) with the following structure:
 ```json
 {
     "TWITCH_TOKEN": "Your twitch token",
@@ -26,8 +26,9 @@
 > [!CAUTION] 
 > Do not share your twitch/streamlabs token, or other sensitive data.
 
-- Set your desired values if needed. (otherwise the program will use the default ones)
-- Display the output of timer.txt and milestones.txt with your desired streaming software.
+2. Set your desired values if needed. (otherwise the program will use the default ones)
+3. Display the output of timer.txt and milestones.txt with your desired streaming software.
+4. Launch the script, input `start` (check other terminal controls in the usage section bellow) to start the timer.
 
 ## Usage:
 - Download the lastest release.
