@@ -5,7 +5,7 @@
     - Timer displayed with streaming software (ie OBS, Streamlabs, etc.)
 
 ## Quick Start:
-1. Create a 'userdata.json' file in your home directory (or use example.userdata.json, remove the "example." part) with the following structure:
+1. Create a `userdata.json` file in your home directory (or use example.userdata.json, remove the "example." part) with the following structure:
 ```json
 {
     "TWITCH_TOKEN": "Your twitch token",
@@ -34,13 +34,10 @@
 - Download the lastest release.
 - Run the script.
 - Use the terminal commands:
-    - start - starts the timer.
-    - pause - pauses the timer.
-    - reset - resets the timer and all values to default ones.
-    - claim - claims the milestone (can also be done with 'Right Shift' button)
-    - exit - exits the program, and closes the script (note that the current values remain saved)
-    - numbers like "60" / "-60" - to manually add or remove time if needed.
-
-## Contributing:
-
+    - `start` - starts the timer.
+    - `pause` - pauses the timer.
+    - `reset` - resets the timer and all values to default ones.
+    - `claim` - claims the milestone (can also be done with 'Right Shift' button)
+    - `exit` - exits the program, and closes the script (note that the current values remain saved)
+    - numbers like `60` / `-60` - to manually add or remove time if needed.
 ----
